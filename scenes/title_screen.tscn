@@ -1,6 +1,6 @@
 [gd_scene load_steps=3 format=3 uid="uid://cpalpnklivfob"]
 
-[ext_resource type="Texture2D" uid="uid://847yokgby5ys" path="res://Assets/detrcv2-1196b335-8aee-4ef5-b9ca-f98bc0abeedd.jpg" id="1_fgkus"]
+[ext_resource type="Texture2D" uid="uid://um352h6rwntr" path="res://Assets/detrcv2-1196b335-8aee-4ef5-b9ca-f98bc0abeedd.jpg" id="1_fgkus"]
 [ext_resource type="Script" uid="uid://yuw3j7mdn4kn" path="res://scenes/title_screen.gd" id="1_sa3yf"]
 
 [node name="TitleScreen" type="Node2D"]

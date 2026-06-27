@@ -1,3 +1,60 @@
-[gd_scene format=3 uid="uid://bkkex4e4xdy4n"]
+[gd_scene load_steps=4 format=3 uid="uid://bkkex4e4xdy4n"]
+
+[ext_resource type="Script" uid="uid://p1b4chmpt135" path="res://scenes/timer_screen.gd" id="1_a74lg"]
+[ext_resource type="Texture2D" uid="uid://fcu83i7by2ds" path="res://assets/level_background.jpg" id="2_c8xsp"]
+[ext_resource type="Texture2D" uid="uid://tdobnbr8sj22" path="res://assets/life.jpg" id="3_fkwfp"]
 
 [node name="Node2D" type="Node2D"]
+script = ExtResource("1_a74lg")
+
+[node name="Background" type="TextureRect" parent="."]
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("2_c8xsp")
+
+[node name="CatContainer" type="HBoxContainer" parent="."]
+offset_left = 56.0
+offset_top = 64.0
+offset_right = 392.0
+offset_bottom = 128.0
+
+[node name="Cat1" type="TextureRect" parent="CatContainer"]
+layout_mode = 2
+texture = ExtResource("3_fkwfp")
+expand_mode = 3
+
+[node name="Cat2" type="TextureRect" parent="CatContainer"]
+layout_mode = 2
+texture = ExtResource("3_fkwfp")
+expand_mode = 3
+
+[node name="Cat3" type="TextureRect" parent="CatContainer"]
+layout_mode = 2
+texture = ExtResource("3_fkwfp")
+expand_mode = 3
+
+[node name="Cat4" type="TextureRect" parent="CatContainer"]
+layout_mode = 2
+texture = ExtResource("3_fkwfp")
+expand_mode = 3
+
+[node name="Cat5" type="TextureRect" parent="CatContainer"]
+layout_mode = 2
+texture = ExtResource("3_fkwfp")
+expand_mode = 3
+
+[node name="Level" type="RichTextLabel" parent="."]
+offset_left = 56.0
+offset_top = 136.0
+offset_right = 496.0
+offset_bottom = 256.0
+theme_override_font_sizes/normal_font_size = 86
+text = "Level #"
+
+[node name="Timer" type="RichTextLabel" parent="."]
+offset_left = 72.0
+offset_top = 256.0
+offset_right = 168.0
+offset_bottom = 320.0
+theme_override_font_sizes/normal_font_size = 46
+text = "0:00"
